@@ -1,0 +1,48 @@
+{
+  "entryQueueLimit" : 10,
+  "vehicleDiscounts" : { },
+  "spots" : [ {
+    "available" : false,
+    "occupyingVehicle" : {
+      "type" : "Car",
+      "licensePlate" : "ABC123",
+      "discount" : 1
+    },
+    "entryTime" : [ 2025, 4, 27, 14, 17, 37, 550914900 ]
+  }, {
+    "available" : false,
+    "occupyingVehicle" : {
+      "type" : "Car",
+      "licensePlate" : "DEF456",
+      "discount" : 1
+    },
+    "entryTime" : [ 2025, 4, 27, 14, 17, 37, 551915400 ]
+  }, {
+    "available" : true,
+    "occupyingVehicle" : null,
+    "entryTime" : null
+  }, {
+    "available" : true,
+    "occupyingVehicle" : null,
+    "entryTime" : null
+  }, {
+    "available" : true,
+    "occupyingVehicle" : null,
+    "entryTime" : null
+  }, {
+    "available" : false,
+    "occupyingVehicle" : {
+      "type" : "Truck",
+      "licensePlate" : "GHI789",
+      "discount" : 1
+    },
+    "entryTime" : [ 2025, 4, 27, 14, 17, 37, 552915400 ]
+  }, {
+    "available" : true,
+    "occupyingVehicle" : null,
+    "entryTime" : null
+  } ],
+  "entryQueue" : [ ],
+  "exitQueue" : [ ],
+  "entryQueueRefusals" : 0
+}
